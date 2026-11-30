@@ -26,3 +26,7 @@ The compositional motion, conditional trajectory and observation-budget experime
 ## V2.5 public methods
 
 The data-independent two-task Gaussian code is in `src/dynamics/task_gaussian.py`. It implements exact game-route cell collapse, common-game covariance, and Cholesky conditioning. Run the algebra tests with `python -m unittest discover -s tests -p 'test_v25*.py' -v`. Research fits, player-level inputs, and replay states are maintained under authorized private access.
+
+## V3 public route-clock methods
+
+The data-independent native-time speed and competing-event utilities are in `src/dynamics/route_clock.py`. Verify them with `python -m unittest discover -s tests -p 'test_v3_clock.py' -v`. This branch contains the operator and algebra tests. Experiment inputs, per-route forecasts and fitted state require authorized private recovery.
