@@ -10,3 +10,9 @@ This public branch contains general evaluation methods and generated controls. T
 The development design fixes a task endpoint before fitting, groups outer folds by athlete, fits scaling on training folds, and compares nested models on identical held-out examples. Recorded termination and unknown truncation have distinct effects on a deadline endpoint. The public controls exercise timestamp anchoring, task-specific signal, and truncation with known truth.
 
 [Competition data](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/data) · [Competition rules](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/rules)
+
+## V2.1 stage status
+
+The anchor audit, observed deadline endpoint and paired transfer experiment are ready for PI review. This branch carries the generic evaluator and simulation fixtures. The official-input replay, competition-specific analysis, figures, scientific decisions and independent bundle verification are available to the authorized owner in the private V2.1 Kaggle notebook.
+
+[Private owner recovery entry](https://www.kaggle.com/code/richedookyu/nfl-research-lab-v2-1-opid-20261130)
