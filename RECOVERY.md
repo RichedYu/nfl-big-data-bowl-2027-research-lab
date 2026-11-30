@@ -1,0 +1,12 @@
+# NFL Research Lab recovery index
+
+This public branch contains general evaluation methods and generated controls. The NFL Big Data Bowl study continues on an authorized private research branch stored in a Git bundle. Authorized project owners can restore the research commit with the bundle in the private Kaggle version. The archive checksum, exact private commit and six input fingerprints are recorded in its version and sent in the PI review.
+
+- Verify the ZIP checksum and run `git bundle verify`.
+- Clone independently with `git clone -b research/v2-opid v21-research.bundle recovery`, then match the HEAD to the private version's manifest.
+- Locate official inputs through the competition mount and verify them against the private snapshot before analysis.
+- Run the public generated controls with `python -m experiments.v21_synthetic --out synthetic.json`. They require NumPy and scikit-learn.
+
+The development design fixes a task endpoint before fitting, groups outer folds by athlete, fits scaling on training folds, and compares nested models on identical held-out examples. Recorded termination and unknown truncation have distinct effects on a deadline endpoint. The public controls exercise timestamp anchoring, task-specific signal, and truncation with known truth.
+
+[Competition data](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/data) · [Competition rules](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/rules)
