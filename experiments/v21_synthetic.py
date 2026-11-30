@@ -59,7 +59,8 @@ def transfer(rng):
             x = np.column_stack([b,s,d])
             go = g+rng.normal(0,.55,n)
             out = g+gamma*u+rng.normal(0,.55,n)
-            f = np.array(list(folds(np.arange(n),5,seed).values()))
+            partition = folds(np.arange(n),5,seed)
+            f = np.array([partition[i] for i in range(n)])
             gains = []
             for y in (go,out,out-go):
                 p = oof(x,y,f,{"MS":[0,1],"MSD":[0,1,2]},10)
