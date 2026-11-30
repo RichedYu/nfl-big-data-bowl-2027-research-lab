@@ -43,3 +43,15 @@ class TaskGaussianTests(unittest.TestCase):
         a = d.evaluate(theta,w,True)/6
         b = d.evaluate(theta,None,True)/6+.5*np.dot(w/6,theta**2)
         self.assertAlmostEqual(a,b,places=13)
+
+    def test_fitted_state_is_serializable(self):
+        import json
+
+        rng = np.random.default_rng(240)
+        athlete = np.repeat(np.arange(6),12)
+        game = np.tile(np.repeat(np.arange(4),3),6)
+        route = np.tile(np.array([0,1,0]),24)
+        design = np.column_stack((np.ones(len(route)),route))
+        y = design@np.array([2.,.1])+rng.normal(0,.5,len(route))
+        state = task_gaussian.fit_tasks(y,design,athlete,game,route,.025,modes=("m2","m3"))
+        json.dumps(state,allow_nan=False)

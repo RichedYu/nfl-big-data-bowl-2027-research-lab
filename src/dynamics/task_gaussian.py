@@ -104,5 +104,5 @@ def fit_tasks(y,x,player,games,tasks,correlation_penalty,location_penalty=2.,mod
                               bounds=(-.95,.95),method="bounded",options={"xatol":1e-6})
         rho = pos.x if pos.success and base["converged"] else 0.
         out["m3"] = package(candidate(rho),g,s,beta,pos.success and base["converged"],pos.nfev,rho)
-        out["m3"]["boundary"] |= abs(rho)>.949
+        out["m3"]["boundary"] = bool(out["m3"]["boundary"] or abs(rho)>.949)
     return out
