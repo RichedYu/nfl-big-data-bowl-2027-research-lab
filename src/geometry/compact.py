@@ -65,6 +65,10 @@ def matched_rotator(scale, active):
     lift[:6, :6] = np.eye(6)
     lift[6:, 6:] = BASIS
     lift = lift[active] / scale[active, None]
+    # Column norms can vary sharply when a fold leaves out an entire route.
+    # A nonzero column rescaling preserves the span and makes rank detection stable.
+    magnitude = np.linalg.norm(lift,axis=0)
+    lift = lift[:,magnitude>0] / magnitude[magnitude>0]
     # The singular-vector orientation is immaterial for isotropic Ridge.
     u, s, _ = np.linalg.svd(lift, full_matrices=False)
     return u[:, s > s[0] * 1e-12]
