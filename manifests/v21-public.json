@@ -1,0 +1,11 @@
+{
+  "stage": "V2.1 PI review",
+  "generators": "generated numeric fixtures with no competition inputs",
+  "artifacts": {
+    "experiments/v21_synthetic.py": "eb3d290607b8c42c938e7d73378341e72e08373442ab840d7897229a30cb8e1b",
+    "src/evaluation/paired_transfer.py": "8093725df4e6e6971c20151cbddb35e4546f3f53a85b1416da85ccb7d25ec411",
+    "docs/paired_transfer_protocol.md": "73b69d9f501867f03bd95a35331c3ca050989ab73759a9cae576fb9fab7e83c3"
+  },
+  "official_inputs": "Six source fingerprints verified on the authorized snapshot. The complete input manifest travels with its private recovery archive.",
+  "recovery_index": "RECOVERY.md"
+}
