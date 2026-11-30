@@ -22,3 +22,7 @@ The anchor audit, observed deadline endpoint and paired transfer experiment are 
 The compositional motion, conditional trajectory and observation-budget experiments have reached PI review. Public artifacts are reusable data-independent algorithms and synthetic tests. The private checkpoint has the exact commit, archive checksum, input-fingerprint check and reproduction outputs.
 
 [Private V2.2 owner recovery](https://www.kaggle.com/code/richedookyu/nfl-research-lab-v2-2-opid-20261130)
+
+## V2.5 public methods
+
+The data-independent two-task Gaussian code is in `src/dynamics/task_gaussian.py`. It implements exact game-route cell collapse, common-game covariance, and Cholesky conditioning. Run the algebra tests with `python -m unittest discover -s tests -p 'test_v25*.py' -v`. Research fits, player-level inputs, and replay states are maintained under authorized private access.
