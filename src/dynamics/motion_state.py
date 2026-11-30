@@ -24,9 +24,16 @@ def boundary(prefix, time):
 def continuous(prefix, time):
     """Return a common short-history state and optional longer-scale diagnostics."""
     p = np.asarray(prefix)
-    v, frame, reliable = boundary(p, time)
+    t = np.asarray(time)
+    if len(p) < 7:
+        raise ValueError("Continuous state requires seven position slots")
+    v, frame, reliable = boundary(p, t)
 
     def changes(k):
+        span = slice(-1-2*k,None)
+        if (not np.isfinite(p[span]).all()
+                or not np.allclose(np.diff(t[span]), NATIVE_TICK, atol=.0005, rtol=0)):
+            return 0., 0., False
         before = p[-1-k] - p[-1-2*k]
         after = p[-1] - p[-1-k]
         a, b = np.linalg.norm(before), np.linalg.norm(after)
