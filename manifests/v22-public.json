@@ -1,0 +1,13 @@
+{
+  "status": "PI review",
+  "method_sha256": {
+    "src/geometry/signature.py": "411682d283488a628c935e02fa2a8caa55b5776c3925dc84aa1e184ee77d358b",
+    "src/representations/local.py": "75f27f1638af1120dac82e4632c3170c2a0d311d02cf608513a71e6252c8eebf",
+    "src/dynamics/conditional.py": "1c3658e475f863bd17b3b925c7527318382669bafbf529be4e4b618178020376",
+    "src/transfer/trajectory.py": "25d6c76a4081aab1efbb959ff9f63241b2cc16cb754d756a49ae24754f280c47",
+    "tests/test_v22.py": "6a5e551c06f9d74b0c36b67fb8f590d63b38ca6fd20a9bcbfa0e7f9e9cb769e8",
+    "docs/compositional_motion_methods.md": "170d5289aa8a09e6a2fd017790cf9d293c1d0352beb94ef60d0ab14cb4e93e5e"
+  },
+  "owner_recovery": "RECOVERY.md",
+  "data_scope": "Data-independent algorithms and generated test fixtures"
+}

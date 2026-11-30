@@ -16,3 +16,9 @@ The development design fixes a task endpoint before fitting, groups outer folds 
 The anchor audit, observed deadline endpoint and paired transfer experiment are ready for PI review. This branch carries the generic evaluator and simulation fixtures. The official-input replay, competition-specific analysis, figures, scientific decisions and independent bundle verification are available to the authorized owner in the private V2.1 Kaggle notebook.
 
 [Private owner recovery entry](https://www.kaggle.com/code/richedookyu/nfl-research-lab-v2-1-opid-20261130)
+
+## V2.2 owner recovery
+
+The compositional motion, conditional trajectory and observation-budget experiments have reached PI review. Public artifacts are reusable data-independent algorithms and synthetic tests. The private checkpoint has the exact commit, archive checksum, input-fingerprint check and reproduction outputs.
+
+[Private V2.2 owner recovery](https://www.kaggle.com/code/richedookyu/nfl-research-lab-v2-2-opid-20261130)
